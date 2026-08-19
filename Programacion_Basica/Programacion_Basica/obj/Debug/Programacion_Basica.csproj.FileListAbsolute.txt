@@ -1,0 +1,9 @@
+D:\UCE\Programacion Basica\Programacion_Basica\Programacion_Basica\bin\Debug\Programacion_Basica.exe.config
+D:\UCE\Programacion Basica\Programacion_Basica\Programacion_Basica\bin\Debug\Programacion_Basica.exe
+D:\UCE\Programacion Basica\Programacion_Basica\Programacion_Basica\bin\Debug\Programacion_Basica.pdb
+D:\UCE\Programacion Basica\Programacion_Basica\Programacion_Basica\obj\Debug\Programacion_Basica.csproj.AssemblyReference.cache
+D:\UCE\Programacion Basica\Programacion_Basica\Programacion_Basica\obj\Debug\Programacion_Basica.Properties.Resources.resources
+D:\UCE\Programacion Basica\Programacion_Basica\Programacion_Basica\obj\Debug\Programacion_Basica.csproj.GenerateResource.cache
+D:\UCE\Programacion Basica\Programacion_Basica\Programacion_Basica\obj\Debug\Programacion_Basica.csproj.CoreCompileInputs.cache
+D:\UCE\Programacion Basica\Programacion_Basica\Programacion_Basica\obj\Debug\Programacion_Basica.exe
+D:\UCE\Programacion Basica\Programacion_Basica\Programacion_Basica\obj\Debug\Programacion_Basica.pdb

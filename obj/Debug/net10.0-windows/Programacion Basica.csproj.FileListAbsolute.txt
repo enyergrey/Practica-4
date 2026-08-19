@@ -1,0 +1,15 @@
+D:\UCE\Programacion Basica\bin\Debug\net10.0-windows\Programacion Basica.exe
+D:\UCE\Programacion Basica\bin\Debug\net10.0-windows\Programacion Basica.deps.json
+D:\UCE\Programacion Basica\bin\Debug\net10.0-windows\Programacion Basica.runtimeconfig.json
+D:\UCE\Programacion Basica\bin\Debug\net10.0-windows\Programacion Basica.dll
+D:\UCE\Programacion Basica\bin\Debug\net10.0-windows\Programacion Basica.pdb
+D:\UCE\Programacion Basica\obj\Debug\net10.0-windows\Programacion Basica.GeneratedMSBuildEditorConfig.editorconfig
+D:\UCE\Programacion Basica\obj\Debug\net10.0-windows\Programacion Basica.AssemblyInfoInputs.cache
+D:\UCE\Programacion Basica\obj\Debug\net10.0-windows\Programacion Basica.AssemblyInfo.cs
+D:\UCE\Programacion Basica\obj\Debug\net10.0-windows\Programacion Basica.csproj.CoreCompileInputs.cache
+D:\UCE\Programacion Basica\obj\Debug\net10.0-windows\Programacion Basica.sourcelink.json
+D:\UCE\Programacion Basica\obj\Debug\net10.0-windows\Programacion Basica.dll
+D:\UCE\Programacion Basica\obj\Debug\net10.0-windows\refint\Programacion Basica.dll
+D:\UCE\Programacion Basica\obj\Debug\net10.0-windows\Programacion Basica.pdb
+D:\UCE\Programacion Basica\obj\Debug\net10.0-windows\Programacion Basica.genruntimeconfig.cache
+D:\UCE\Programacion Basica\obj\Debug\net10.0-windows\ref\Programacion Basica.dll
